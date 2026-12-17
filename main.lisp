@@ -9,7 +9,8 @@
      #+clisp system::simple-interrupt-condition
      #+ecl ext:interactive-interrupt
      #+allegro excl:interrupt-signal
-     #+lispworks conditions:keyboard-break)))
+     #+lispworks conditions:keyboard-break
+     #+miser miser-sys:interactive-interrupt)))
 
 (define-condition user-abort (#.(get-implementation-condition))
   ()
